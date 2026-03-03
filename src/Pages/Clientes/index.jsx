@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import { api } from "../../Services/api";
 import { toast } from "sonner";
-import { FormCliente } from "./FormCliente"; // Importação do novo formulário
+import { FormCliente } from "./FormCliente";
 
-export function Clientes() {
+export default function Clientes() {
   const [clientes, setClientes] = useState([]);
   const [vendas, setVendas] = useState([]);
 
@@ -31,7 +31,7 @@ export function Clientes() {
         await api.delete(`/clientes/${id}`);
         toast.success("Cliente removido com sucesso!");
         carregarDados();
-      } catch (error) {
+      } catch {
         toast.error("Erro ao excluir cliente.");
       }
     }
@@ -40,10 +40,9 @@ export function Clientes() {
   return (
     <div className="p-8 max-w-6xl mx-auto">
       <h1 className="text-3xl font-black text-green-800 mb-8 tracking-tighter">
-        Painel de Clientes
+        Cadastro de Clientes
       </h1>
 
-      {/* Reintegrando o formulário para Jadean e Joancélio */}
       <FormCliente onClienteCadastrado={carregarDados} />
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
