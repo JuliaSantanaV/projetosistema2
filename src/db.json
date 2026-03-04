@@ -1,0 +1,494 @@
+{
+  "clientes": [
+    {
+      "id": "1",
+      "nomeFazenda": "Fazenda Boa Vista",
+      "cidade": "Muriaé"
+    },
+    {
+      "id": "7858",
+      "nomeFazenda": "sdfdsfdsf",
+      "cidade": "sdfsdfsdfsd"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Fertilizante NPK 10-10-10",
+      "preco": 150,
+      "estoque": 50
+    },
+    {
+      "id": "2",
+      "nome": "Semente de Milho (Saco 20kg)",
+      "preco": 420,
+      "estoque": 15
+    }
+  ],
+  "vendas": [
+    {
+      "id": "1",
+      "clienteNome": "Fazenda Boa Vista",
+      "produtoNome": "Fertilizante NPK",
+      "quantidade": 10,
+      "valorTotal": 1500
+    },
+    {
+      "id": "92fb",
+      "clienteNome": "Fazenda Boa Vista",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 3,
+      "valorTotal": 450,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "eddd",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 350,
+      "valorTotal": 52500,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "f5e8",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Semente de Milho (Saco 20kg)",
+      "quantidade": 500,
+      "valorTotal": 210000,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "aeee",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Semente de Milho (Saco 20kg)",
+      "quantidade": 500,
+      "valorTotal": 210000,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "ab7c",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Semente de Milho (Saco 20kg)",
+      "quantidade": 500,
+      "valorTotal": 210000,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "3bd9",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Semente de Milho (Saco 20kg)",
+      "quantidade": 500,
+      "valorTotal": 210000,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "f980",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Semente de Milho (Saco 20kg)",
+      "quantidade": 500,
+      "valorTotal": 210000,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "0146",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Semente de Milho (Saco 20kg)",
+      "quantidade": 500,
+      "valorTotal": 210000,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "844a",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Semente de Milho (Saco 20kg)",
+      "quantidade": 500,
+      "valorTotal": 210000,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "edc1",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Semente de Milho (Saco 20kg)",
+      "quantidade": 500,
+      "valorTotal": 210000,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "e3cc",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "3d13",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "cad9",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "5994",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "cb77",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "59f1",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "8e7d",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "4086",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "e91d",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "f664",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "0aa0",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "1afd",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "9f74",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "b4e7",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "1a7e",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "ca26",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "fd2d",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "89f2",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "1cbc",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "88aa",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "70ee",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "f114",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "8eb7",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "f8de",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "d5c0",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "372f",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "a00a",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "ce81",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "87c3",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "4923",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "ec16",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "a359",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "7059",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "c695",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "5a12",
+      "clienteNome": "JUJU DO PIX",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "ebdf",
+      "clienteNome": "JULIA",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "88be",
+      "clienteNome": "JULIA",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "faf3",
+      "clienteNome": "JULIA",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "e896",
+      "clienteNome": "JULIA",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "d421",
+      "clienteNome": "JULIA",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "dfc9",
+      "clienteNome": "JULIA",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "7888",
+      "clienteNome": "JULIA",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "63ff",
+      "clienteNome": "JULIA",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "84ad",
+      "clienteNome": "JULIA",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "8200",
+      "clienteNome": "JULIA",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "1aed",
+      "clienteNome": "JULIA",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    },
+    {
+      "id": "99a6",
+      "clienteNome": "JULIA",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 1,
+      "valorTotal": 150,
+      "data": "03/03/2026"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
